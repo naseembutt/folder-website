@@ -1,0 +1,23 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Roboto', Arial, sans-serif; }
+.top-nav { display: flex; justify-content: space-between; padding: 15px 20px; align-items: center; }
+.nav-left a { text-decoration: none; color: #5f6368; font-size: 13px; font-weight: 500; margin-right: 15px; }
+.nav-left a.active { color: #1a73e8; border-bottom: 2px solid #1a73e8; padding-bottom: 5px; }
+.nav-right { display: flex; align-items: center; gap: 18px; }
+.apps-icon { font-size: 20px; color: #5f6368; }
+.profile-pic { width: 32px; height: 32px; background: #e67e22; color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; }
+.logo-section { text-align: center; font-size: 82px; font-weight: 500; margin-top: 45px; letter-spacing: -3px; }
+.g-blue { color: #4285F4; } .o-red { color: #EA4335; } .o-yellow { color: #FBBC05; } .l-green { color: #34A853; } .e-red { color: #EA4335; }
+.search-box { display: flex; justify-content: center; margin-top: 30px; padding: 0 15px; }
+.search-inner { width: 100%; max-width: 584px; height: 46px; border: 1px solid #dfe1e5; border-radius: 24px; display: flex; align-items: center; padding: 0 14px; background: white; }
+.search-icon svg { width: 20px; height: 20px; fill: #9aa0a6; margin-top: 3px; }
+.input-field { flex: 1; border: none; outline: none; font-size: 16px; padding: 0 12px; }
+.action-icons { display: flex; align-items: center; gap: 12px; }
+.action-icons img { width: 24px; height: 24px; cursor: pointer; }
+.language-bar { text-align: center; font-size: 13px; margin: 25px 0; color: #3c4043; }
+.language-bar a { text-decoration: none; color: #1a0dab; margin-left: 8px; }
+.trending-container { max-width: 584px; margin: 0 auto; padding: 0 20px; border-top: 1px solid #f1f3f4; }
+.trending-header { display: flex; justify-content: space-between; padding: 15px 0; font-size: 17px; color: #202124; }
+.trending-list { list-style: none; }
+.trending-list li { padding: 14px 0; border-bottom: 1px solid #f1f3f4; font-size: 15px; color: #202124; display: flex; align-items: center; }
+.icon-trend { margin-right: 15px; filter: grayscale(1); opacity: 0.6; }
+footer { position: fixed; bottom: 0; width: 100%; background: #f2f2f2; padding: 15px 20px; border-top: 1px solid #dadce0; color: #70757a; font-size: 15px; }
